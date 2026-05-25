@@ -90,6 +90,7 @@ if __name__ == "__main__":
 | CVE | Product | Type | Severity |
 |-----|---------|------|----------|
 | 🔴 **CVE-2026-29041** | Chamilo LMS 1.11.32 | Authenticated RCE via unrestricted file upload | **Critical** |
+| 🔴 **CVE-2026-35196** | Chamilo LMS 2.0.0-rc | OS Command Injection on Chamilo LMS | **Critical** |
 
 </div>
 
