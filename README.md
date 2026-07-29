@@ -39,7 +39,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 
-class kx00007:
+class KX00007:
     def __init__(self):
         self.alias        = "kx00007"
         self.role         = ["Security Researcher", "Exploit Developer", "CVE Hunter"]
@@ -66,7 +66,7 @@ class kx00007:
         return "[+] All systems armed. Hunting for bugs."
 
 if __name__ == "__main__":
-    attacker = kx00007()
+    attacker = KX00007()
     print(attacker.get_status())
 ```
 
