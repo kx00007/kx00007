@@ -139,7 +139,7 @@ if __name__ == "__main__":
 <div align="center">
 
 ```
- "Find it. Report it. Fix it." 
+ "[Rule] If I play, I play to win!" 
 ```
 
 </div>
